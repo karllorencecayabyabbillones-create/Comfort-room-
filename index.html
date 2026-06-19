@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Comfort Room</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: monospace;
+  background: #070b14;
+  color: #d7f7ff;
+}
+
+h1 {
+  text-align: center;
+  margin-top: 25px;
+}
+
+.small {
+  text-align: center;
+  opacity: 0.7;
+}
+
+#menu {
+  padding: 20px;
+}
+
+.btn {
+  display: block;
+  margin: 10px auto;
+  padding: 14px;
+  width: 88%;
+  max-width: 380px;
+  background: #14213d;
+  border: 1px solid #2a3c60;
+  color: #d7f7ff;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #1d2c4d;
+}
+
+.page {
+  display: none;
+  padding: 25px;
+  max-width: 750px;
+  margin: auto;
+  line-height: 1.8;
+}
+
+.back {
+  margin-bottom: 20px;
+  background: #1d2c4d;
+}
+</style>
+</head>
+
+<body>
+
+<div id="menu">
+  <h1>Comfort Room</h1>
+  <p class="small">What are you feeling right now?</p>
+
+  <button class="btn" onclick="openPage('burnout')">Burn out</button>
+  <button class="btn" onclick="openPage('tired')">Mentally tired</button>
+  <button class="btn" onclick="openPage('jealousy')">Jealousy</button>
+  <button class="btn" onclick="openPage('overthinking')">Overthinking</button>
+  <button class="btn" onclick="openPage('misunderstood')">Misunderstanding</button>
+  <button class="btn" onclick="openPage('moveon')">Can't move on</button>
+  <button class="btn" onclick="openPage('struggling')">Struggling</button>
+  <button class="btn" onclick="openPage('selfblame')">Blaming self</button>
+  <button class="btn" onclick="openPage('burden')">Feeling like a burden</button>
+  <button class="btn" onclick="openPage('anxious')">Anxious</button>
+  <button class="btn" onclick="openPage('avoidant')">Avoidant behavior</button>
+  <button class="btn" onclick="openPage('attachment')">Attachment issues</button>
+</div>
+
+<!-- TEMPLATE STYLE PAGES -->
+
+<div id="burnout" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Burn out</h2>
+<p>You don’t need to keep pushing when you’re empty.</p>
+<p>Burnout isn’t laziness — it’s overload. You’ve been carrying too much for too long without enough rest.</p>
+<p>Stopping doesn’t mean you’re falling behind. It means you’re recovering.</p>
+</div>
+
+<div id="tired" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Mentally tired</h2>
+<p>You are allowed to pause.</p>
+<p>You don’t need to earn rest or prove exhaustion.</p>
+<p>Your mind is tired because it’s been working nonstop trying to understand everything.</p>
+</div>
+
+<div id="jealousy" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Jealousy</h2>
+<p>Jealousy usually points to something you value deeply.</p>
+<p>It doesn’t make you bad — it makes you human.</p>
+<p>But don’t let it turn into self-hate. What you feel still deserves understanding.</p>
+</div>
+
+<div id="overthinking" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Overthinking</h2>
+<p>Your thoughts are not always facts.</p>
+<p>Sometimes your mind creates stories to fill uncertainty.</p>
+<p>You don’t need to answer every thought that shows up.</p>
+</div>
+
+<div id="misunderstood" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Misunderstanding</h2>
+<p>Not being understood doesn’t erase your truth.</p>
+<p>Some feelings are just hard for others to see clearly.</p>
+<p>It doesn’t mean you’re wrong — it means you’re complex.</p>
+</div>
+
+<div id="moveon" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Can't move on</h2>
+<p>Moving on doesn’t mean forgetting.</p>
+<p>It means slowly removing the emotional weight something has on you.</p>
+<p>You’re allowed to take time. Healing isn’t a deadline.</p>
+</div>
+
+<div id="struggling" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Struggling</h2>
+<p>You don’t need to pretend you’re okay.</p>
+<p>Struggling doesn’t mean failing — it means you’re still trying while things are hard.</p>
+<p>That effort alone matters more than you think.</p>
+</div>
+
+<div id="selfblame" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Blaming yourself</h2>
+<p>You are not responsible for everything that went wrong.</p>
+<p>Not everything is your fault, even if your mind tells you otherwise.</p>
+<p>Be kinder to yourself than your thoughts are right now.</p>
+</div>
+
+<div id="burden" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Feeling like a burden</h2>
+<p>You are not a burden for having emotions.</p>
+<p>People who care about you don’t see you as something heavy to carry.</p>
+<p>Your presence is not a problem.</p>
+</div>
+
+<div id="anxious" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Anxious</h2>
+<p>Your body is reacting like something is wrong, even if nothing is happening right now.</p>
+<p>Try to slow down your breathing. You are safe in this moment.</p>
+<p>This feeling will pass, even if it feels loud right now.</p>
+</div>
+
+<div id="avoidant" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Avoidant behavior</h2>
+<p>Pulling away is sometimes your mind trying to protect you.</p>
+<p>But you don’t always have to disappear to feel safe.</p>
+<p>Connection doesn’t have to be overwhelming.</p>
+</div>
+
+<div id="attachment" class="page">
+<button class="btn back" onclick="back()">Back</button>
+<h2>Attachment issues</h2>
+<p>Getting attached easily doesn’t mean something is wrong with you.</p>
+<p>It just means you feel deeply and value connection.</p>
+<p>The goal isn’t to stop feeling — it’s to learn balance.</p>
+</div>
+
+<script>
+function openPage(id){
+  document.getElementById("menu").style.display = "none";
+  document.querySelectorAll(".page").forEach(p => p.style.display = "none");
+  document.getElementById(id).style.display = "block";
+}
+
+function back(){
+  document.querySelectorAll(".page").forEach(p => p.style.display = "none");
+  document.getElementById("menu").style.display = "block";
+}
+</script>
+
+</body>
+</html>
